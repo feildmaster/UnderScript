@@ -5,6 +5,7 @@
 1. The Claim All button on the Quests page now disappears once every completed quest is claimed
 1. Fixed old chat messages coming back as new ones: restored chat history is now ordered by message instead of by when it was restored, and saved history older than 30 minutes is no longer restored when a page loads
 1. Fixed a "Label not provided" error, which stopped the breaking card art setting from applying, when settings were read before translations had loaded
+1. Fixed claimed quest toasts being stretched by blank space around the reward
 
 ## Version 0.66.2 (2026-12-01)
 1. Fixed the surrender button being disabled for the whole game in story mode

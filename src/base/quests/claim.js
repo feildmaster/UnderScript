@@ -34,7 +34,7 @@ wrap(() => {
     const quest = getQuests().find(({ id }) => `${id}` === questId);
     toast({
       title: new Translation('toast.quest.claimed', { fallback: 'Claimed Quest' }),
-      text: `${quest?.name ?? ''}<br>${reward?.innerHTML ?? ''}`,
+      text: `${quest?.name ?? ''}<br>${reward?.innerHTML.replace(/\s+/g, ' ').trim() ?? ''}`,
     });
   }
 
