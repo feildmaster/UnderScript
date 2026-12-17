@@ -1,11 +1,11 @@
 # UnderScript Changelog
 
-## Unreleased
-1. Fixed the content of new skin, avatar, emote, bundle, pass and card toasts not being centered
+## Version 0.66.3 (2026-12-16)
+1. Fixed the content of new content toasts not being centered
 1. The Claim All button on the Quests page now disappears once every completed quest is claimed
-1. Fixed old chat messages coming back as new ones: restored chat history is now ordered by message instead of by when it was restored, and saved history older than 30 minutes is no longer restored when a page loads
-1. Fixed a "Label not provided" error, which stopped the breaking card art setting from applying, when settings were read before translations had loaded
-1. Fixed claimed quest toasts being stretched by blank space around the reward
+1. Fixed old chat messages coming back as new ones
+1. Fixed the "Label not provided" error
+1. Fixed claimed quest toasts being massive
 
 ## Version 0.66.2 (2026-12-01)
 1. Fixed the surrender button being disabled for the whole game in story mode
